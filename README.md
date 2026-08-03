@@ -13,26 +13,6 @@
   </picture>
 </div>
 
-<!-- Self-hosted GitHub statistics.
-     The shared github-readme-stats instance is often rate-limited or paused.
-     Deploy your own fork (https://github.com/anuraghazra/github-readme-stats) to
-     Vercel, put a classic PAT in Vercel's encrypted PAT_1 env var, then replace
-     the URL below with your deployment.
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=subheeksh5599&hide_rank=true&hide_border=true&bg_color=0A101F&title_color=22D3EE&icon_color=A78BFA&text_color=94A3B8&border_color=1E293B&count_private=true&show_icons=true">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=subheeksh5599&hide_rank=true&hide_border=true&bg_color=FFFFFF&title_color=0891B2&icon_color=7C3AED&text_color=475569&border_color=E2E8F0&count_private=true&show_icons=true">
-    <img width="49%" alt="subheeksh's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=subheeksh5599&hide_rank=true&hide_border=true&bg_color=FFFFFF&title_color=0891B2&icon_color=7C3AED&text_color=475569&border_color=E2E8F0&count_private=true&show_icons=true">
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=subheeksh5599&hide_border=true&bg_color=0A101F&title_color=22D3EE&text_color=94A3B8&border_color=1E293B&layout=compact">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=subheeksh5599&hide_border=true&bg_color=FFFFFF&title_color=0891B2&text_color=475569&border_color=E2E8F0&layout=compact">
-    <img width="49%" alt="subheeksh's most used languages" src="https://github-readme-stats.vercel.app/api/top-langs?username=subheeksh5599&hide_border=true&bg_color=FFFFFF&title_color=0891B2&text_color=475569&border_color=E2E8F0&layout=compact">
-  </picture>
-</div>
--->
-
 <!-- Real contribution activity -->
 <div align="center">
   <picture>
