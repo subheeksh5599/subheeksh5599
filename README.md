@@ -6,8 +6,6 @@
 
 Onchain systems · Agentic software · Security & privacy
 
-[GitHub](https://github.com/subheeksh5599) · [LinkedIn](https://www.linkedin.com/in/subheeksh-komari-a42334397)
-
 </div>
 
 ---
