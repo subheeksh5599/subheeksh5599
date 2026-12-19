@@ -17,6 +17,9 @@ I build across Web3 and AI, exploring safer smart contracts, private onchain sys
 **Hackathon wins**  
 Ledger · TrendSpider · Portaldot · OpenServ · Somnia
 
+**Buildathon wins**  
+Stellar · Midnight
+
 **Grant**  
 Solana Agentic Grant
 
