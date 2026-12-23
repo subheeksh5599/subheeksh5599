@@ -21,7 +21,7 @@ Ledger · TrendSpider · Portaldot · OpenServ · Somnia
 Stellar · Midnight
 
 **Grant**  
-Solana Agentic Grant
+Solana
 
 ---
 
