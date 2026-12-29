@@ -23,7 +23,7 @@ Stellar · Midnight
 **Grant**  
 Solana
 
-**Bounty program**
+**Bounty program**  
 Midnight Network
 
 ---
