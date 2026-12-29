@@ -23,6 +23,9 @@ Stellar · Midnight
 **Grant**  
 Solana
 
+**Bounty program**
+Midnight Network
+
 ---
 
 <sub>Rust · Solana / Anchor · Solidity · TypeScript · EVM</sub>
